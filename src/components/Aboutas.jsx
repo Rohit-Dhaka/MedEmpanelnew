@@ -1,7 +1,7 @@
 import React from "react";
 import Certificate from '../assets/img/Certificate_page-0001.webp'
 import Certificate2 from '../assets/img/HR Certificate.pdf-2_page-0001.jpg'
-import Dirimg from '../assets/img/th.jpg'
+import Dirimg from '../assets/img/D.png'
 
 const Aboutas = () => {
   return (
@@ -55,7 +55,10 @@ const Aboutas = () => {
               Economical and Efficient.</p>
           </div>
           <div className="lg:w-5/12 w-full px-3 " data-aos="fade-up">
-            <img src={Dirimg} alt="img" className="w-full" />
+          <div className="  ">
+            <img src={Dirimg} alt="img" className="w-full " />
+
+          </div>
           </div>
         </div>
         

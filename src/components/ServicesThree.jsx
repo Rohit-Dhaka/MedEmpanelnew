@@ -32,6 +32,45 @@ Improved operational efficiency and staff performance
 Elevate Your Healthcare Facility Today! Commit to excellence and become a benchmark for quality healthcare by achieving Full NABH Certification.
         </h6>
       </div>
+      <div className="">
+        <div className="max-w-[900px] text-[#323232] text-base space-y-6 pb-20" data-aos="fade-up">
+  <h3 className="text-xl font-semibold">What is NABH Certification?</h3>
+  <p>NABH is a constituent board of the Quality Council of India (QCI)...</p>
+
+  <h3 className="text-xl font-semibold">Why Choose Full NABH Certification?</h3>
+  <ul className="list-disc pl-5 space-y-2">
+    <li><strong>High-Quality Patient Care:</strong> Your hospital adopts evidence-based protocols...</li>
+    <li><strong>Safety and Risk Management:</strong> Strict compliance with safety norms reduces risks...</li>
+    <li><strong>Recognition and Trust:</strong> NABH builds trust with patients, insurers, etc.</li>
+    <li><strong>Operational Excellence:</strong> Standardized processes improve efficiency.</li>
+    <li><strong>Legal and Regulatory Compliance:</strong> Ensures adherence to healthcare laws.</li>
+  </ul>
+
+  <h3 className="text-xl font-semibold">Who Should Apply?</h3>
+  <p>Multi-specialty Hospitals, Daycare centers, Teaching Hospitals, and more...</p>
+
+  <h3 className="text-xl font-semibold">Steps to Achieve NABH Accreditation</h3>
+  <ol className="list-decimal pl-5 space-y-2">
+    <li>Gap Analysis & Planning</li>
+    <li>Documentation & Policy Formation</li>
+    <li>Staff Training & Capacity Building</li>
+    <li>Implementation & Internal Audit</li>
+    <li>Apply for NABH</li>
+    <li>Assessment & Accreditation</li>
+  </ol>
+
+  <h3 className="text-xl font-semibold">Why Choose Us?</h3>
+  <ul className="list-disc pl-5">
+    <li>Policy drafting & documentation</li>
+    <li>Staff training modules</li>
+    <li>On-site and virtual audits</li>
+    <li>Mock assessments</li>
+  </ul>
+
+  <p><strong>Contact us today</strong> to schedule a free consultation.</p>
+</div>
+
+      </div>
     </div>
   </section>
   )

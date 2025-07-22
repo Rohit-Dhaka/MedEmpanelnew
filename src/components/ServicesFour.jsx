@@ -2,6 +2,7 @@ import React from 'react';
 import Ellipes21 from '../assets/img/Ellipes21.svg';
 import Ellipes22 from '../assets/img/Ellipes22.svg';
 import Tpa from '../assets/img/tpa-logo.webp';
+import { Link } from 'react-router-dom';
 
 const ServicesFour = () => {
   return (
@@ -66,9 +67,13 @@ const ServicesFour = () => {
             Handling these steps alone can be time-consuming — let our experts manage everything for you.
           </p>
 
-          <button className="bg-[#9064EE] hover:bg-[#7a4be6] text-white px-6 py-3 rounded-full font-semibold transition duration-300 shadow-md">
+          <Link to='/contact' className="bg-[#9064EE] hover:bg-[#7a4be6] text-white px-6 py-3 rounded-full font-semibold transition duration-300 shadow-md">
             Get Free Consultation
-          </button>
+          </Link>
+          
+        </div>
+        <div className="">
+          
         </div>
       </div>
     </section>

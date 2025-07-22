@@ -63,7 +63,7 @@ export default function Contact() {
                   href="tel:+8950960627"
                   className="ml-4 text-md tracking-wide font-semibold w-40"
                 >
-                  +8950960627
+                  +91 8950960627
                 </a>
               </div>
 
